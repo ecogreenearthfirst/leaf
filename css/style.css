@@ -1241,3 +1241,322 @@ h2 {
     }
 
 }
+/* ==========================================
+   ECO GREEN PROFESSIONAL FOOTER
+========================================== */
+
+.eco-footer {
+    background: #0d3d20;
+    color: #ffffff;
+
+    padding: 50px 30px 20px;
+    margin-top: 60px;
+}
+
+
+/* ==================================
+   THREE COLUMN FOOTER
+================================== */
+
+.eco-footer .footer-container {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr)
+        minmax(0, 1.4fr)
+        minmax(0, 1fr);
+
+    gap: 40px;
+
+    max-width: 1400px;
+
+    margin: 0 auto;
+
+    align-items: start;
+}
+
+
+/* ==================================
+   LEFT: KEYWORDS
+================================== */
+
+.eco-footer .footer-keywords {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    text-align: left;
+
+    margin: 0;
+
+    padding: 0;
+}
+
+.eco-footer .footer-keywords h3 {
+
+    color: #c9e879;
+
+    font-size: 18px;
+
+    margin: 0 0 20px;
+
+    font-weight: 700;
+}
+
+.eco-footer .keyword-list {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    width: 100%;
+}
+
+.eco-footer .keyword-list span {
+
+    display: block;
+
+    color: #e5f4e8;
+
+    font-size: 14px;
+
+    line-height: 1.6;
+
+    text-align: left;
+
+    overflow-wrap: break-word;
+}
+
+
+/* ==================================
+   MIDDLE: BRAND DETAILS
+================================== */
+
+.eco-footer .footer-brand {
+
+    text-align: center;
+
+    padding: 0 10px;
+}
+
+.eco-footer .footer-brand h3 {
+
+    color: #ffffff;
+
+    font-size: 32px;
+
+    font-weight: 800;
+
+    margin: 0;
+
+    letter-spacing: 1px;
+}
+
+.eco-footer .footer-brand small {
+
+    display: block;
+
+    color: #c9e879;
+
+    font-size: 13px;
+
+    letter-spacing: 3px;
+
+    margin-top: 6px;
+}
+
+.eco-footer .tagline {
+
+    color: #ffffff;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    margin: 20px 0 12px;
+}
+
+.eco-footer .sub-tagline {
+
+    color: #dce8dd;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+    max-width: 420px;
+
+    margin: 0 auto;
+}
+
+
+/* ==================================
+   RIGHT: ADDRESS AND CONTACT
+================================== */
+
+.eco-footer .footer-address {
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    gap: 12px;
+
+    text-align: left;
+
+    font-style: normal;
+
+    color: #e5f4e8;
+
+    font-size: 14px;
+
+    overflow-wrap: anywhere;
+}
+
+.eco-footer .footer-address h3 {
+
+    color: #c9e879;
+
+    font-size: 18px;
+
+    font-weight: 700;
+
+    margin: 0 0 8px;
+}
+
+.eco-footer .footer-address strong {
+
+    color: #ffffff;
+
+    font-size: 15px;
+}
+
+.eco-footer .footer-address span {
+
+    color: #e5f4e8;
+
+    font-size: 14px;
+}
+
+.eco-footer .footer-address a {
+
+    color: #e5f4e8;
+
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.eco-footer .footer-address a:hover {
+
+    color: #c9e879;
+
+    text-decoration: underline;
+}
+
+
+/* ==================================
+   COPYRIGHT
+================================== */
+
+.eco-footer .footer-copyright {
+
+    text-align: center;
+
+    max-width: 1400px;
+
+    margin: 40px auto 0;
+
+    padding: 20px 0 5px;
+
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.eco-footer .footer-copyright small {
+
+    color: #dce8dd;
+
+    font-size: 13px;
+}
+
+
+/* ==================================
+   TABLET RESPONSIVE
+================================== */
+
+@media (max-width: 992px) {
+
+    .eco-footer .footer-container {
+
+        grid-template-columns: 1fr 1fr;
+
+        gap: 35px;
+    }
+
+    .eco-footer .footer-brand {
+
+        grid-column: 1 / -1;
+
+        grid-row: 1;
+    }
+
+}
+
+
+/* ==================================
+   MOBILE RESPONSIVE
+================================== */
+
+@media (max-width: 768px) {
+
+    .eco-footer {
+
+        padding: 40px 20px 20px;
+    }
+
+    .eco-footer .footer-container {
+
+        grid-template-columns: 1fr;
+
+        gap: 35px;
+    }
+
+    .eco-footer .footer-brand {
+
+        grid-column: auto;
+
+        grid-row: auto;
+
+        text-align: center;
+    }
+
+    .eco-footer .footer-keywords {
+
+        align-items: flex-start;
+
+        text-align: left;
+    }
+
+    .eco-footer .footer-address {
+
+        align-items: flex-start;
+
+        text-align: left;
+    }
+
+    .eco-footer .footer-copyright {
+
+        margin-top: 30px;
+    }
+
+}
