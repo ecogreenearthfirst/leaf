@@ -1560,3 +1560,36 @@ h2 {
     }
 
 }
+
+    /* ==================================
+    PRODUCT DISPLAY IMPROVEMENTS
+    ================================== */
+
+    .products-grid {
+        width: 100%;
+        max-width: 1400px;
+        margin: 0 auto;
+    }
+
+    .product {
+        display: flex;
+        flex-direction: column;
+        min-width: 0;
+    }
+
+    .product-content {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .product .quantity {
+        margin-top: auto;
+        padding-top: 16px;
+    }
+
+    .product-photo {
+        display: block;
+        width: 100%;
+        object-fit: contain;
+    }
