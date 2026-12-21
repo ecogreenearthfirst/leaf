@@ -64,7 +64,11 @@ a{
     text-align:center;
     padding:8px 14px;
     font-size:.9rem;
+<<<<<<< HEAD
 } 
+=======
+}
+>>>>>>> f953c85f803c7f7c2521f48845d94101b8a178ed
 
 /* ==================================
    HEADER
@@ -596,6 +600,7 @@ h2{
     .footer-address{
         text-align:center;
     }
+<<<<<<< HEAD
 }
 /* Top announcement bar */
 .topbar {
@@ -633,4 +638,6 @@ h2{
         justify-content: center;
         text-align: center;
     }
+=======
+>>>>>>> f953c85f803c7f7c2521f48845d94101b8a178ed
 }
