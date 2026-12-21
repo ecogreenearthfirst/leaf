@@ -64,7 +64,7 @@ a{
     text-align:center;
     padding:8px 14px;
     font-size:.9rem;
-}
+} 
 
 /* ==================================
    HEADER
@@ -595,5 +595,42 @@ h2{
 
     .footer-address{
         text-align:center;
+    }
+}
+/* Top announcement bar */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 20px;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+/* WhatsApp contact */
+.whatsapp-contact {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.whatsapp-contact img {
+    width: 22px;
+    height: 22px;
+}
+
+.whatsapp-contact:hover {
+    opacity: 0.85;
+}
+
+/* Mobile display */
+@media (max-width: 600px) {
+    .topbar {
+        justify-content: center;
+        text-align: center;
     }
 }
